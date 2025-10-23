@@ -1,0 +1,10 @@
+--- SCRABBLED STRING ---
+AUTOMNOITA
+--- SORTED COURSES ---
+[('CS101', 50), ('EE301', 45), ('MA202', 35), ('PY451', 30)]
+--- SET OPERATIONS ---
+Intersection: ['Aditi', 'Priya', 'Rohan']
+Union: ['Aditi', 'Kunal', 'Neha', 'Priya', 'Rohan', 'Sameer', 'Vikram']
+Difference: ['Kunal', 'Vikram']
+--- STUDENT DICTIONARY ---
+{'Kunal': ['robotics_club'], 'Aditi': ['ai_club', 'robotics_club'], 'Rohan': ['ai_club', 'robotics_club'], 'Priya': ['ai_club', 'robotics_club'], 'Vikram': ['robotics_club'], 'Sameer': ['ai_club'], 'Neha': ['ai_club']}
